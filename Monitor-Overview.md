@@ -38,6 +38,10 @@ The amount of Nano that waits to be received by the node account.
 
 The representative of the node account. If it says *Account not opened* send some Nano to the node account to open it (A "Open Block" is the first block in the account ledger).
 
+### Voting Weight
+
+The combined balances of all accounts who set up their representative to the nodes address. This is determining the voting power of the node account in the whole Nano network.
+
 ## System Info
 
 ### Hostname
