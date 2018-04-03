@@ -1,5 +1,3 @@
-# Uptimerobot Node Monitoring
-
 You can monitor your own node by setting up the Uptimerobot.com service.
 
 1. Go to [Uptimerobot.com](https://uptimerobot.com/) and set up an account

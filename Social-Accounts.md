@@ -1,5 +1,3 @@
-# Social Accounts
-
 You can add your social accounts to the Node Monitor so it gains more trust as everybody knows who is behind the node.
 
 1. Choose any icon from [Font Awesome](https://fontawesome.com/icons?d=gallery&s=brands)
