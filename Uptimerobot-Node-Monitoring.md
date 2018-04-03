@@ -5,6 +5,7 @@ You can monitor your own node by setting up the Uptimerobot.com service.
 1. Go to [Uptimerobot.com](https://uptimerobot.com/) and set up an account
 
 2. Add a new monitor
+
 ![Add](https://i.imgur.com/sRgQc4T.png)
 
 3. Enter the following information:
