@@ -11,7 +11,7 @@ You can add your social accounts to the Node Monitor so it gains more trust as e
 ```
 $socials['ICONNAME'] = 'https://mysocial.com/NANOFAN1337';
 ```
-Note, that you can enlarge icons by adding `fa-2x`to `ICONNAME`, e.g.
+Note, that you can enlarge icons by adding `fa-2x` to `ICONNAME`, e.g.
 
 ```
 $socials['reddit fa-2x']
