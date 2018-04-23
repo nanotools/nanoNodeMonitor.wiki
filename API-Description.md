@@ -1,4 +1,4 @@
-Nano node monitor comes with an API that can be accessed via HTTP at URL `http://<node-monitor-url>/api.php`, e.g. http://138.197.179.164/api.php 
+Nano Node Monitor comes with an API that can be accessed via HTTP at URL `http://<node-monitor-url>/api.php`, e.g. http://138.197.179.164/api.php 
 
 The node monitor will respond with a JSON struct that looks as follows. All the information that is available at the node monitor's frontend (and more) is also delivered via the API. 
 
