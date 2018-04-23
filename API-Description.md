@@ -127,24 +127,227 @@ Version of the Nano node monitor.
 _Since version 1.4.2_
    
   
+## currentBlock
 
-   "currentBlock":8361435,
-   "uncheckedBlocks":1937,
-   "blockSync":100,
-   "numPeers":689,
-   "accBalanceMnano":0,
-   "accBalanceRaw":0,
-   "accPendingMnano":0,
-   "accPendingRaw":0,
-   "repAccount":"xrb_1f56swb9qtpy3yoxiscq9799nerek153w43yjc9atoaeg3e91cc9zfr89ehj",
-   "repAccountShort":"xrb_1f56s...89ehj",
-   "repAccountUrl":"https:\/\/nano.meltingice.net\/explorer\/account\/xrb_1f56swb9qtpy3yoxiscq9799nerek153w43yjc9atoaeg3e91cc9zfr89ehj",
-   "votingWeight":2948.5985790953,
-   "systemLoad":1.65,
-   "systemUptime":"1 days, 20 hrs, 40 mins",
-   "usedMem":318,
-   "totalMem":992,
-   "nanoNodeName":"dbachm123-nanoNode",
+```
+{  
+   "currentBlock":8361435
+}
+```
+
+The latest block that your node has synced.
+
+_Since version 1.3.6_
+   
+
+## uncheckedBlocks
+
+```
+{  
+   "uncheckedBlocks":1937
+}
+```
+
+The number of blocks that are currently not in the local ledger. At normal operation this should be less than 1000 but can increase over time.
+
+_Since version 1.3.6_
+   
+## blockSync
+
+```
+{  
+    "blockSync":100
+}
+```
+
+Sync status of the monitored Nano node in percent.
+
+_Since version 1.4.0_
+
+   
+## numPeers
+
+```
+{  
+    "numPeers":689
+}
+```
+
+The number of neighbor nodes that this node is connected to.
+
+_Since version 1.3.6_
+
+   
+## accBalanceMnano
+
+```
+{  
+   "accBalanceMnano":0
+}
+```
+
+Account balance in Nano. 
+
+_Since version 1.3.6_
+
+
+## accBalanceRaw
+
+```
+{  
+   "accBalanceRaw":0
+}
+```
+
+Account balance in Raw. 
+
+_Since version 1.3.6_
+
+
+## accPendingMnano
+
+```
+{  
+   "accPendingMnano":0
+}
+```
+
+Pending account balance in Nano. 
+
+_Since version 1.3.6_
+
+
+## accPendingRaw
+
+```
+{  
+   "accPendingRaw":0
+}
+```
+
+Pending account balance in Raw. 
+
+_Since version 1.3.6_
+
+
+## repAccount
+
+```
+{  
+   "repAccount":"xrb_1f56swb9qtpy3yoxiscq9799nerek153w43yjc9atoaeg3e91cc9zfr89ehj"
+}
+```
+
+Account of the representative of the monitored Nano node. 
+
+_Since version 1.3.6_
+
+
+## repAccountShort
+
+```
+{  
+   "repAccountShort":"xrb_1f56s...89ehj"
+}
+```
+
+Short account of the representative of the monitored Nano node. 
+
+_Since version 1.3.6_
+
+## repAccountUrl
+
+```
+{  
+   "repAccountUrl":"https:\/\/nano.meltingice.net\/explorer\/account\/xrb_1f56swb9qtpy3yoxiscq9799nerek153w43yjc9atoaeg3e91cc9zfr89ehj"
+}
+```
+
+URL of block explorer showing information about the representative account of the monitored Nano node. 
+
+_Since version 1.3.6_
+   
+
+## votingWeight
+
+```
+{  
+      "votingWeight":2948.5985790953
+}
+```
+
+The combined balances of all accounts who set up their representative to the monitored node's address. This is determining the voting power of the node account in the whole Nano network.
+
+_Since version 1.3.6_
+
+
+## systemLoad
+
+```
+{  
+   "systemLoad":1.65
+}
+```
+
+The [load](https://askubuntu.com/questions/532845/what-is-system-load/532860#532860) of the system. 
+
+_Since version 1.3.6_
+
+
+## systemLoad
+
+```
+{  
+   "systemUptime":"1 days, 20 hrs, 40 mins"
+}
+```
+
+System uptime. 
+
+_Since version 1.3.6_
+
+## usedMem
+
+```
+{  
+   "usedMem":318
+}
+```
+
+Amount of used memory in MB. 
+
+_Since version 1.3.6_
+
+
+## totalMem
+
+```
+{  
+   "totalMem":992
+}
+```
+
+Amount of total memory installed in MB. 
+
+_Since version 1.3.6_
+
+
+## nanoNodeName
+
+```
+{  
+   "nanoNodeName":"dbachm123-nanoNode"
+}
+```
+
+Name of the monitored Nano node. 
+
+_Since version 1.3.6_
+
+## nodeNinja
+
+```
+{  
    "nodeNinja":{  
       "account":"xrb_1f56swb9qtpy3yoxiscq9799nerek153w43yjc9atoaeg3e91cc9zfr89ehj",
       "lastVoted":"2018-04-23T17:54:49.640Z",
@@ -162,3 +365,10 @@ _Since version 1.4.2_
       "delegators":20,
       "votingweight":2.8186967460668e+33
    }
+}
+```
+
+A JSON struct containing the [API response of Nano Node Ninja](https://nanonode.ninja/api).
+
+_Since version 1.4.0_
+
