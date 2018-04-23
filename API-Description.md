@@ -1,3 +1,37 @@
+# Table of Contents
+
+- [Overview](#overview)
+- [Description](#description)
+  * [nanoNodeAccount](#nanonodeaccount)
+  * [nanoNodeAccountShort](#nanonodeaccountshort)
+  * [nanoNodeAccountUrl](#nanonodeaccounturl)
+  * [version](#version)
+  * [newNodeVersionAvailable](#newnodeversionavailable)
+  * [nodeMonitorVersion](#nodemonitorversion)
+  * [currentBlock](#currentblock)
+  * [uncheckedBlocks](#uncheckedblocks)
+  * [blockSync](#blocksync)
+  * [numPeers](#numpeers)
+  * [accBalanceMnano](#accbalancemnano)
+  * [accBalanceRaw](#accbalanceraw)
+  * [accPendingMnano](#accpendingmnano)
+  * [accPendingRaw](#accpendingraw)
+  * [repAccount](#repaccount)
+  * [repAccountShort](#repaccountshort)
+  * [repAccountUrl](#repaccounturl)
+  * [votingWeight](#votingweight)
+  * [systemLoad](#systemload)
+  * [systemLoad](#systemload-1)
+  * [usedMem](#usedmem)
+  * [totalMem](#totalmem)
+  * [nanoNodeName](#nanonodename)
+  * [nodeNinja](#nodeninja)
+
+
+***
+
+
+
 # Overview
 
 Nano Node Monitor comes with an API that can be accessed via HTTP at URL `http://<node-monitor-url>/api.php`, e.g. http://138.197.179.164/api.php 
