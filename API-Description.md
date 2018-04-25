@@ -21,7 +21,7 @@
   * [repAccountUrl](#repaccounturl)
   * [votingWeight](#votingweight)
   * [systemLoad](#systemload)
-  * [systemUptime](#systemUptime)
+  * [systemUptime](#systemuptime)
   * [usedMem](#usedmem)
   * [totalMem](#totalmem)
   * [nanoNodeName](#nanonodename)
