@@ -21,7 +21,7 @@
   * [repAccountUrl](#repaccounturl)
   * [votingWeight](#votingweight)
   * [systemLoad](#systemload)
-  * [systemLoad](#systemload-1)
+  * [systemUptime](#systemUptime)
   * [usedMem](#usedmem)
   * [totalMem](#totalmem)
   * [nanoNodeName](#nanonodename)
@@ -328,7 +328,7 @@ The [load](https://askubuntu.com/questions/532845/what-is-system-load/532860#532
 _Since version 1.3.6_
 
 
-## systemLoad
+## systemUptime
 
 ```
 {  
