@@ -25,7 +25,7 @@
   * [usedMem](#usedmem)
   * [totalMem](#totalmem)
   * [nanoNodeName](#nanonodename)
-  * [nodeLocation](#nodeLocation)
+  * [nodeLocation](#nodelocation)
   * [nodeNinja](#nodeninja)
   * [currency](#currency)
   * [currencySymbol](#currencySymbol)
