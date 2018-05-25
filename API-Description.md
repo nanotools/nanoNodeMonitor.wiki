@@ -25,6 +25,7 @@
   * [usedMem](#usedmem)
   * [totalMem](#totalmem)
   * [nanoNodeName](#nanonodename)
+  * [nodeLocation](#nodeLocation)
   * [nodeNinja](#nodeninja)
   * [currency](#currency)
   * [currencySymbol](#currencySymbol)
@@ -379,6 +380,20 @@ _Since version 1.3.6_
 Name of the monitored Nano node. 
 
 _Since version 1.3.6_
+
+## nodeLocation
+
+```
+{  
+   "nodeLocation":"Germany"
+}
+```
+
+Location of the monitored Nano node. 
+
+_Since version 1.4.6_
+
+
 
 ## nodeNinja
 
