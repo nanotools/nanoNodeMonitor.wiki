@@ -406,3 +406,28 @@ A JSON struct containing the [API response of Nano Node Ninja](https://nanonode.
 
 _Since version 1.4.0_
 
+## currency
+
+```
+{  
+   "currency":"nano"
+}
+```
+
+Currency of the monitored node, e.g. nano or banano.
+
+_Since version 1.4.6_
+
+## currencySymbol
+
+```
+{  
+   "currencySymbol":"NANO"
+}
+```
+
+Currency symbol of the monitored node, e.g. NANO or BANANO.
+
+_Since version 1.4.6_
+
+
