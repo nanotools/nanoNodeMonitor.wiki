@@ -23,19 +23,19 @@ Edit it according to your needs and you're good to go!
 version: '3'
 services:
   monitor:
-    image: "nanotools/nanonodemonitor"
+    image: "nanotools/nanonodemonitor:latest"
     restart: "unless-stopped"
     ports:
      - "80:80"
     volumes:
      - "~:/opt"
   node:
-    image: "nanocurrency/nano"
+    image: "nanocurrency/nano:V22.0"
     restart: "unless-stopped"
     ports:
-     - "7075:7075/udp"
      - "7075:7075"
      - "127.0.0.1:7076:7076"
+     - "127.0.0.1:7078:7078"
     volumes:
      - "~:/root"
 ```
